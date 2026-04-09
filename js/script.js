@@ -28,12 +28,6 @@
         if (preloaderCounter) {
             preloaderCounter.textContent = count;
         }
-        if (preloaderLine) {
-            preloaderLine.style.setProperty('--progress', count + '%');
-            const afterEl = preloaderLine.querySelector('::after') || preloaderLine;
-            preloaderLine.style.cssText = '';
-        }
-
         // Update the pseudo-element width via CSS custom property
         if (preloaderLine) {
             preloaderLine.style.setProperty('--w', count + '%');
@@ -99,7 +93,7 @@
         animateCursor();
 
         // Hover effect on interactive elements
-        var hoverTargets = document.querySelectorAll('a, button, .work-card, .service-item, .process-step');
+        const hoverTargets = document.querySelectorAll('a, button, .work-card, .service-item, .process-step');
         hoverTargets.forEach(function (el) {
             el.addEventListener('mouseenter', function () {
                 cursor.classList.add('hover');
@@ -118,7 +112,7 @@
 
     // Scroll behavior
     window.addEventListener('scroll', function () {
-        var scrollY = window.scrollY;
+        const scrollY = window.scrollY;
 
         if (nav) {
             if (scrollY > 50) {
