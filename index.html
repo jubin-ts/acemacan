@@ -1,0 +1,963 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ACEMACAN — Digital Innovation Studio</title>
+    <meta name="description" content="Acemacan is a world-class digital innovation studio specializing in strategy, design, development, and digital marketing. We craft award-winning digital experiences that drive growth.">
+    <meta name="keywords" content="digital agency, web design, web development, branding, digital marketing, UI/UX, Acemacan">
+    <meta name="author" content="Acemacan">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="ACEMACAN — Digital Innovation Studio">
+    <meta property="og:description" content="We craft award-winning digital experiences that drive growth.">
+    <meta property="og:type" content="website">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Favicon (inline SVG) -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>◆</text></svg>">
+</head>
+<body>
+
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="preloader-inner">
+            <div class="preloader-line"></div>
+            <div class="preloader-text">
+                <span class="preloader-counter">0</span>
+                <span class="preloader-label">Loading Experience</span>
+            </div>
+            <div class="preloader-brand">ACEMACAN</div>
+        </div>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div class="cursor" id="cursor">
+        <div class="cursor-dot"></div>
+        <div class="cursor-outline"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="nav" id="nav">
+        <div class="nav-inner">
+            <a href="#" class="nav-logo" aria-label="Acemacan Home">
+                <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                    <rect width="40" height="40" rx="8" fill="currentColor"/>
+                    <path d="M12 28L20 12L28 28H24L20 20L16 28H12Z" fill="#0a0a0a"/>
+                </svg>
+                <span>ACEMACAN</span>
+            </a>
+            <div class="nav-links">
+                <a href="#about" class="nav-link" data-text="About">About</a>
+                <a href="#services" class="nav-link" data-text="Services">Services</a>
+                <a href="#work" class="nav-link" data-text="Work">Work</a>
+                <a href="#team" class="nav-link" data-text="Team">Team</a>
+                <a href="#contact" class="nav-link" data-text="Contact">Contact</a>
+            </div>
+            <button class="nav-menu-btn" id="menuBtn" aria-label="Toggle Menu">
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu-inner">
+            <a href="#about" class="mobile-menu-link">About</a>
+            <a href="#services" class="mobile-menu-link">Services</a>
+            <a href="#work" class="mobile-menu-link">Work</a>
+            <a href="#team" class="mobile-menu-link">Team</a>
+            <a href="#contact" class="mobile-menu-link">Contact</a>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-bg">
+            <div class="hero-gradient"></div>
+            <div class="hero-grid"></div>
+            <div class="hero-particles" id="heroParticles"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge reveal-up">
+                <span class="hero-badge-dot"></span>
+                Digital Innovation Studio
+            </div>
+            <h1 class="hero-title">
+                <span class="hero-title-line reveal-up">
+                    <span>We Create</span>
+                </span>
+                <span class="hero-title-line reveal-up">
+                    <span class="hero-title-italic">Digital</span>
+                    <span>Experiences</span>
+                </span>
+                <span class="hero-title-line reveal-up">
+                    <span>That</span>
+                    <span class="hero-title-stroke">Matter</span>
+                </span>
+            </h1>
+            <p class="hero-subtitle reveal-up">
+                We are Acemacan — a world-class digital studio crafting immersive web experiences, 
+                powerful brands, and scalable digital solutions for forward-thinking companies.
+            </p>
+            <div class="hero-cta reveal-up">
+                <a href="#work" class="btn btn-primary">
+                    <span>Explore Our Work</span>
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                        <path d="M5 10H15M15 10L10 5M15 10L10 15" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </a>
+                <a href="#contact" class="btn btn-ghost">Get in Touch</a>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <div class="hero-scroll-line"></div>
+            <span>Scroll to explore</span>
+        </div>
+        <div class="hero-stats reveal-up">
+            <div class="hero-stat">
+                <span class="hero-stat-number" data-count="150">0</span><span class="hero-stat-plus">+</span>
+                <span class="hero-stat-label">Projects Delivered</span>
+            </div>
+            <div class="hero-stat">
+                <span class="hero-stat-number" data-count="50">0</span><span class="hero-stat-plus">+</span>
+                <span class="hero-stat-label">Global Clients</span>
+            </div>
+            <div class="hero-stat">
+                <span class="hero-stat-number" data-count="12">0</span><span class="hero-stat-plus">+</span>
+                <span class="hero-stat-label">Awards Won</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Marquee -->
+    <section class="marquee-section">
+        <div class="marquee">
+            <div class="marquee-inner">
+                <span>Strategy</span>
+                <span class="marquee-dot">◆</span>
+                <span>Design</span>
+                <span class="marquee-dot">◆</span>
+                <span>Development</span>
+                <span class="marquee-dot">◆</span>
+                <span>Branding</span>
+                <span class="marquee-dot">◆</span>
+                <span>Marketing</span>
+                <span class="marquee-dot">◆</span>
+                <span>Innovation</span>
+                <span class="marquee-dot">◆</span>
+                <span>Strategy</span>
+                <span class="marquee-dot">◆</span>
+                <span>Design</span>
+                <span class="marquee-dot">◆</span>
+                <span>Development</span>
+                <span class="marquee-dot">◆</span>
+                <span>Branding</span>
+                <span class="marquee-dot">◆</span>
+                <span>Marketing</span>
+                <span class="marquee-dot">◆</span>
+                <span>Innovation</span>
+                <span class="marquee-dot">◆</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about section" id="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag reveal-up">01 / About Us</span>
+                <h2 class="section-title reveal-up">
+                    We're not just another<br>
+                    <em>digital agency.</em>
+                </h2>
+            </div>
+            <div class="about-grid">
+                <div class="about-visual reveal-up">
+                    <div class="about-image-wrapper">
+                        <!-- SVG Art Illustration -->
+                        <svg class="about-svg" viewBox="0 0 600 700" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <defs>
+                                <linearGradient id="aboutGrad1" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#c8ff00;stop-opacity:1" />
+                                    <stop offset="100%" style="stop-color:#00d4ff;stop-opacity:1" />
+                                </linearGradient>
+                                <linearGradient id="aboutGrad2" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#ff6b35;stop-opacity:0.8" />
+                                    <stop offset="100%" style="stop-color:#c8ff00;stop-opacity:0.8" />
+                                </linearGradient>
+                            </defs>
+                            <rect x="50" y="50" width="500" height="600" rx="24" fill="#111"/>
+                            <circle cx="300" cy="280" r="120" fill="url(#aboutGrad1)" opacity="0.15"/>
+                            <circle cx="200" cy="380" r="80" fill="url(#aboutGrad2)" opacity="0.1"/>
+                            <rect x="100" y="120" width="200" height="4" rx="2" fill="url(#aboutGrad1)" opacity="0.6"/>
+                            <rect x="100" y="140" width="140" height="4" rx="2" fill="#fff" opacity="0.2"/>
+                            <rect x="100" y="180" width="400" height="1" fill="#fff" opacity="0.05"/>
+                            <text x="100" y="240" font-family="Inter, sans-serif" font-size="48" font-weight="800" fill="white">Think.</text>
+                            <text x="100" y="300" font-family="Inter, sans-serif" font-size="48" font-weight="800" fill="url(#aboutGrad1)">Create.</text>
+                            <text x="100" y="360" font-family="Inter, sans-serif" font-size="48" font-weight="800" fill="white">Deliver.</text>
+                            <rect x="100" y="400" width="400" height="1" fill="#fff" opacity="0.05"/>
+                            <circle cx="120" cy="460" r="12" fill="url(#aboutGrad1)" opacity="0.8"/>
+                            <rect x="150" y="450" width="300" height="8" rx="4" fill="#222"/>
+                            <rect x="150" y="450" width="240" height="8" rx="4" fill="url(#aboutGrad1)" opacity="0.5"/>
+                            <circle cx="120" cy="500" r="12" fill="url(#aboutGrad2)" opacity="0.8"/>
+                            <rect x="150" y="490" width="300" height="8" rx="4" fill="#222"/>
+                            <rect x="150" y="490" width="180" height="8" rx="4" fill="url(#aboutGrad2)" opacity="0.5"/>
+                            <circle cx="120" cy="540" r="12" fill="#00d4ff" opacity="0.8"/>
+                            <rect x="150" y="530" width="300" height="8" rx="4" fill="#222"/>
+                            <rect x="150" y="530" width="280" height="8" rx="4" fill="#00d4ff" opacity="0.3"/>
+                        </svg>
+                    </div>
+                    <div class="about-experience">
+                        <span class="about-exp-number">8+</span>
+                        <span class="about-exp-text">Years of<br>Excellence</span>
+                    </div>
+                </div>
+                <div class="about-content">
+                    <p class="about-description reveal-up">
+                        Acemacan is a full-service digital innovation studio founded on the belief 
+                        that exceptional design and cutting-edge technology can transform businesses. 
+                        We partner with ambitious brands to create digital experiences that captivate 
+                        audiences and drive measurable results.
+                    </p>
+                    <p class="about-description reveal-up">
+                        From startups to Fortune 500 companies, we bring the same level of passion, 
+                        precision, and creativity to every project. Our multidisciplinary team of 
+                        strategists, designers, and engineers work in harmony to deliver solutions 
+                        that exceed expectations.
+                    </p>
+                    <div class="about-features reveal-up">
+                        <div class="about-feature">
+                            <div class="about-feature-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                    <path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </div>
+                            <h4>Award-Winning Design</h4>
+                            <p>Recognized globally for our innovative approach to digital design and user experience.</p>
+                        </div>
+                        <div class="about-feature">
+                            <div class="about-feature-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                    <path d="M13 2L3 14H12L11 22L21 10H12L13 2Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </div>
+                            <h4>Lightning Performance</h4>
+                            <p>We build blazing-fast digital products optimized for performance and conversion.</p>
+                        </div>
+                        <div class="about-feature">
+                            <div class="about-feature-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                    <path d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22Z" stroke="currentColor" stroke-width="1.5"/>
+                                    <path d="M2 12H22M12 2C14.5013 4.73835 15.9228 8.29203 16 12C15.9228 15.708 14.5013 19.2616 12 22C9.49872 19.2616 8.07725 15.708 8 12C8.07725 8.29203 9.49872 4.73835 12 2Z" stroke="currentColor" stroke-width="1.5"/>
+                                </svg>
+                            </div>
+                            <h4>Global Reach</h4>
+                            <p>Serving clients across 15+ countries with culturally aware digital solutions.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services section" id="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag reveal-up">02 / Services</span>
+                <h2 class="section-title reveal-up">
+                    What we do<br>
+                    <em>exceptionally well.</em>
+                </h2>
+            </div>
+            <div class="services-list">
+                <div class="service-item reveal-up" data-service="strategy">
+                    <div class="service-number">01</div>
+                    <div class="service-content">
+                        <h3 class="service-title">Digital Strategy</h3>
+                        <p class="service-desc">We analyze your market, audience, and competition to craft data-driven strategies that position your brand for success in the digital landscape.</p>
+                        <ul class="service-tags">
+                            <li>Market Research</li>
+                            <li>Brand Strategy</li>
+                            <li>Digital Roadmap</li>
+                            <li>Competitive Analysis</li>
+                        </ul>
+                    </div>
+                    <div class="service-visual">
+                        <svg viewBox="0 0 200 200" fill="none">
+                            <circle cx="100" cy="100" r="80" stroke="url(#sGrad1)" stroke-width="2" stroke-dasharray="8 4"/>
+                            <circle cx="100" cy="100" r="50" fill="url(#sGrad1)" opacity="0.1"/>
+                            <circle cx="100" cy="60" r="8" fill="#c8ff00"/>
+                            <circle cx="140" cy="110" r="6" fill="#00d4ff"/>
+                            <circle cx="70" cy="130" r="7" fill="#ff6b35"/>
+                            <line x1="100" y1="60" x2="140" y2="110" stroke="#fff" stroke-width="1" opacity="0.3"/>
+                            <line x1="140" y1="110" x2="70" y2="130" stroke="#fff" stroke-width="1" opacity="0.3"/>
+                            <line x1="70" y1="130" x2="100" y2="60" stroke="#fff" stroke-width="1" opacity="0.3"/>
+                            <defs>
+                                <linearGradient id="sGrad1" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#c8ff00"/>
+                                    <stop offset="100%" style="stop-color:#00d4ff"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                </div>
+
+                <div class="service-item reveal-up" data-service="design">
+                    <div class="service-number">02</div>
+                    <div class="service-content">
+                        <h3 class="service-title">UI/UX Design</h3>
+                        <p class="service-desc">We create stunning, intuitive interfaces that delight users and drive engagement. Every pixel is crafted with purpose and precision.</p>
+                        <ul class="service-tags">
+                            <li>User Interface</li>
+                            <li>User Experience</li>
+                            <li>Interaction Design</li>
+                            <li>Design Systems</li>
+                        </ul>
+                    </div>
+                    <div class="service-visual">
+                        <svg viewBox="0 0 200 200" fill="none">
+                            <rect x="40" y="30" width="120" height="140" rx="12" stroke="#c8ff00" stroke-width="2"/>
+                            <rect x="55" y="50" width="90" height="12" rx="6" fill="#c8ff00" opacity="0.3"/>
+                            <rect x="55" y="72" width="60" height="8" rx="4" fill="#fff" opacity="0.15"/>
+                            <rect x="55" y="90" width="90" height="50" rx="8" fill="url(#sGrad2)" opacity="0.15"/>
+                            <circle cx="100" cy="115" r="12" fill="#c8ff00" opacity="0.4"/>
+                            <rect x="55" y="150" width="40" height="8" rx="4" fill="#00d4ff" opacity="0.4"/>
+                            <defs>
+                                <linearGradient id="sGrad2" x1="55" y1="90" x2="145" y2="140">
+                                    <stop offset="0%" style="stop-color:#c8ff00"/>
+                                    <stop offset="100%" style="stop-color:#00d4ff"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                </div>
+
+                <div class="service-item reveal-up" data-service="development">
+                    <div class="service-number">03</div>
+                    <div class="service-content">
+                        <h3 class="service-title">Web Development</h3>
+                        <p class="service-desc">We build high-performance web applications and websites using the latest technologies. Clean code, scalable architecture, blazing speed.</p>
+                        <ul class="service-tags">
+                            <li>Frontend</li>
+                            <li>Backend</li>
+                            <li>Full-Stack</li>
+                            <li>E-Commerce</li>
+                        </ul>
+                    </div>
+                    <div class="service-visual">
+                        <svg viewBox="0 0 200 200" fill="none">
+                            <text x="50" y="80" font-family="monospace" font-size="14" fill="#c8ff00" opacity="0.8">&lt;div&gt;</text>
+                            <text x="70" y="100" font-family="monospace" font-size="12" fill="#00d4ff" opacity="0.6">&lt;h1&gt;Hello&lt;/h1&gt;</text>
+                            <text x="70" y="120" font-family="monospace" font-size="12" fill="#ff6b35" opacity="0.6">&lt;p&gt;World&lt;/p&gt;</text>
+                            <text x="50" y="140" font-family="monospace" font-size="14" fill="#c8ff00" opacity="0.8">&lt;/div&gt;</text>
+                            <rect x="40" y="55" width="2" height="100" fill="url(#sGrad3)"/>
+                            <defs>
+                                <linearGradient id="sGrad3" x1="0" y1="55" x2="0" y2="155">
+                                    <stop offset="0%" style="stop-color:#c8ff00"/>
+                                    <stop offset="100%" style="stop-color:#00d4ff"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                </div>
+
+                <div class="service-item reveal-up" data-service="marketing">
+                    <div class="service-number">04</div>
+                    <div class="service-content">
+                        <h3 class="service-title">Digital Marketing</h3>
+                        <p class="service-desc">We amplify your digital presence through targeted campaigns, SEO excellence, and data-driven growth strategies that deliver ROI.</p>
+                        <ul class="service-tags">
+                            <li>SEO</li>
+                            <li>Content Marketing</li>
+                            <li>Social Media</li>
+                            <li>Analytics</li>
+                        </ul>
+                    </div>
+                    <div class="service-visual">
+                        <svg viewBox="0 0 200 200" fill="none">
+                            <rect x="50" y="140" width="20" height="30" rx="4" fill="#c8ff00" opacity="0.4"/>
+                            <rect x="80" y="110" width="20" height="60" rx="4" fill="#c8ff00" opacity="0.6"/>
+                            <rect x="110" y="80" width="20" height="90" rx="4" fill="#00d4ff" opacity="0.6"/>
+                            <rect x="140" y="50" width="20" height="120" rx="4" fill="url(#sGrad4)" opacity="0.8"/>
+                            <path d="M60 130 L90 100 L120 70 L150 40" stroke="#c8ff00" stroke-width="2" stroke-linecap="round"/>
+                            <circle cx="150" cy="40" r="4" fill="#c8ff00"/>
+                            <defs>
+                                <linearGradient id="sGrad4" x1="140" y1="50" x2="160" y2="170">
+                                    <stop offset="0%" style="stop-color:#c8ff00"/>
+                                    <stop offset="100%" style="stop-color:#00d4ff"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                </div>
+
+                <div class="service-item reveal-up" data-service="branding">
+                    <div class="service-number">05</div>
+                    <div class="service-content">
+                        <h3 class="service-title">Brand Identity</h3>
+                        <p class="service-desc">We build memorable brand identities that resonate with your audience. From logos to complete brand systems, we make your brand unforgettable.</p>
+                        <ul class="service-tags">
+                            <li>Logo Design</li>
+                            <li>Visual Identity</li>
+                            <li>Brand Guidelines</li>
+                            <li>Packaging</li>
+                        </ul>
+                    </div>
+                    <div class="service-visual">
+                        <svg viewBox="0 0 200 200" fill="none">
+                            <circle cx="100" cy="90" r="40" stroke="url(#sGrad5)" stroke-width="3"/>
+                            <circle cx="100" cy="90" r="25" fill="url(#sGrad5)" opacity="0.15"/>
+                            <text x="88" y="97" font-family="Inter, sans-serif" font-size="24" font-weight="800" fill="#c8ff00">A</text>
+                            <rect x="60" y="145" width="80" height="4" rx="2" fill="#fff" opacity="0.15"/>
+                            <rect x="70" y="157" width="60" height="4" rx="2" fill="#fff" opacity="0.1"/>
+                            <defs>
+                                <linearGradient id="sGrad5" x1="60" y1="50" x2="140" y2="130">
+                                    <stop offset="0%" style="stop-color:#c8ff00"/>
+                                    <stop offset="100%" style="stop-color:#ff6b35"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Work / Portfolio Section -->
+    <section class="work section" id="work">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag reveal-up">03 / Our Work</span>
+                <h2 class="section-title reveal-up">
+                    Selected<br>
+                    <em>projects.</em>
+                </h2>
+            </div>
+            <div class="work-grid">
+                <article class="work-card reveal-up" data-category="Web Design">
+                    <div class="work-card-image">
+                        <svg viewBox="0 0 800 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="800" height="500" fill="#111"/>
+                            <rect x="40" y="40" width="720" height="420" rx="16" fill="#0a0a0a" stroke="#222" stroke-width="1"/>
+                            <circle cx="70" cy="70" r="8" fill="#ff5f57"/>
+                            <circle cx="95" cy="70" r="8" fill="#febc2e"/>
+                            <circle cx="120" cy="70" r="8" fill="#28c840"/>
+                            <rect x="80" y="110" width="280" height="40" rx="8" fill="#c8ff00" opacity="0.15"/>
+                            <rect x="80" y="165" width="200" height="12" rx="4" fill="#fff" opacity="0.1"/>
+                            <rect x="80" y="185" width="300" height="8" rx="4" fill="#fff" opacity="0.05"/>
+                            <rect x="80" y="200" width="250" height="8" rx="4" fill="#fff" opacity="0.05"/>
+                            <rect x="460" y="110" width="260" height="200" rx="12" fill="url(#wGrad1)" opacity="0.2"/>
+                            <circle cx="590" cy="210" r="40" fill="#c8ff00" opacity="0.1"/>
+                            <rect x="80" y="280" width="120" height="40" rx="20" fill="#c8ff00" opacity="0.2"/>
+                            <rect x="80" y="350" width="640" height="80" rx="12" fill="#151515"/>
+                            <defs>
+                                <linearGradient id="wGrad1" x1="460" y1="110" x2="720" y2="310">
+                                    <stop offset="0%" style="stop-color:#c8ff00"/>
+                                    <stop offset="100%" style="stop-color:#00d4ff"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                    <div class="work-card-content">
+                        <span class="work-card-category">Web Design & Development</span>
+                        <h3 class="work-card-title">Nexus Finance Platform</h3>
+                        <p class="work-card-desc">A complete digital banking experience redesign with real-time dashboards and seamless UX.</p>
+                    </div>
+                </article>
+
+                <article class="work-card reveal-up" data-category="Branding">
+                    <div class="work-card-image">
+                        <svg viewBox="0 0 800 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="800" height="500" fill="#0a0808"/>
+                            <circle cx="400" cy="250" r="150" fill="url(#wGrad2)" opacity="0.1"/>
+                            <circle cx="400" cy="250" r="100" stroke="#ff6b35" stroke-width="2" stroke-dasharray="10 5"/>
+                            <text x="340" y="270" font-family="Inter, sans-serif" font-size="72" font-weight="900" fill="#ff6b35" opacity="0.9">V</text>
+                            <rect x="300" y="370" width="200" height="4" rx="2" fill="#fff" opacity="0.15"/>
+                            <rect x="330" y="385" width="140" height="3" rx="1.5" fill="#fff" opacity="0.08"/>
+                            <circle cx="200" cy="100" r="30" fill="#ff6b35" opacity="0.05"/>
+                            <circle cx="650" cy="400" r="40" fill="#ff6b35" opacity="0.05"/>
+                            <defs>
+                                <linearGradient id="wGrad2" x1="250" y1="100" x2="550" y2="400">
+                                    <stop offset="0%" style="stop-color:#ff6b35"/>
+                                    <stop offset="100%" style="stop-color:#ff2d55"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                    <div class="work-card-content">
+                        <span class="work-card-category">Brand Identity</span>
+                        <h3 class="work-card-title">Vertex Studios Rebrand</h3>
+                        <p class="work-card-desc">Complete brand transformation for a leading creative studio, from identity to guidelines.</p>
+                    </div>
+                </article>
+
+                <article class="work-card reveal-up" data-category="E-Commerce">
+                    <div class="work-card-image">
+                        <svg viewBox="0 0 800 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="800" height="500" fill="#080812"/>
+                            <rect x="80" y="60" width="250" height="380" rx="16" fill="#111" stroke="#222" stroke-width="1"/>
+                            <rect x="110" y="90" width="190" height="200" rx="8" fill="url(#wGrad3)" opacity="0.15"/>
+                            <rect x="110" y="310" width="120" height="12" rx="4" fill="#fff" opacity="0.15"/>
+                            <rect x="110" y="330" width="80" height="10" rx="4" fill="#00d4ff" opacity="0.4"/>
+                            <rect x="110" y="360" width="100" height="30" rx="15" fill="#00d4ff" opacity="0.2"/>
+                            <rect x="400" y="60" width="250" height="380" rx="16" fill="#111" stroke="#222" stroke-width="1"/>
+                            <rect x="430" y="90" width="190" height="200" rx="8" fill="url(#wGrad3b)" opacity="0.15"/>
+                            <rect x="430" y="310" width="120" height="12" rx="4" fill="#fff" opacity="0.15"/>
+                            <rect x="430" y="330" width="80" height="10" rx="4" fill="#c8ff00" opacity="0.4"/>
+                            <rect x="430" y="360" width="100" height="30" rx="15" fill="#c8ff00" opacity="0.2"/>
+                            <defs>
+                                <linearGradient id="wGrad3" x1="110" y1="90" x2="300" y2="290">
+                                    <stop offset="0%" style="stop-color:#00d4ff"/>
+                                    <stop offset="100%" style="stop-color:#7b61ff"/>
+                                </linearGradient>
+                                <linearGradient id="wGrad3b" x1="430" y1="90" x2="620" y2="290">
+                                    <stop offset="0%" style="stop-color:#c8ff00"/>
+                                    <stop offset="100%" style="stop-color:#00d4ff"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                    <div class="work-card-content">
+                        <span class="work-card-category">E-Commerce</span>
+                        <h3 class="work-card-title">Lumière Fashion Store</h3>
+                        <p class="work-card-desc">A luxury e-commerce platform with immersive product experiences and 40% conversion boost.</p>
+                    </div>
+                </article>
+
+                <article class="work-card reveal-up" data-category="App Design">
+                    <div class="work-card-image">
+                        <svg viewBox="0 0 800 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="800" height="500" fill="#080810"/>
+                            <rect x="280" y="30" width="240" height="440" rx="30" fill="#111" stroke="#333" stroke-width="2"/>
+                            <rect x="360" y="45" width="80" height="6" rx="3" fill="#333"/>
+                            <rect x="300" y="80" width="200" height="60" rx="12" fill="url(#wGrad4)" opacity="0.2"/>
+                            <rect x="300" y="155" width="200" height="80" rx="12" fill="#1a1a1a"/>
+                            <rect x="315" y="170" width="100" height="8" rx="4" fill="#fff" opacity="0.15"/>
+                            <rect x="315" y="185" width="150" height="6" rx="3" fill="#fff" opacity="0.08"/>
+                            <rect x="315" y="200" width="60" height="20" rx="10" fill="#7b61ff" opacity="0.3"/>
+                            <rect x="300" y="250" width="95" height="95" rx="12" fill="#1a1a1a"/>
+                            <rect x="405" y="250" width="95" height="95" rx="12" fill="#1a1a1a"/>
+                            <circle cx="347" cy="297" r="20" fill="#c8ff00" opacity="0.15"/>
+                            <circle cx="452" cy="297" r="20" fill="#7b61ff" opacity="0.15"/>
+                            <rect x="300" y="360" width="200" height="60" rx="12" fill="url(#wGrad4)" opacity="0.1"/>
+                            <defs>
+                                <linearGradient id="wGrad4" x1="300" y1="80" x2="500" y2="140">
+                                    <stop offset="0%" style="stop-color:#7b61ff"/>
+                                    <stop offset="100%" style="stop-color:#00d4ff"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                    <div class="work-card-content">
+                        <span class="work-card-category">Mobile App</span>
+                        <h3 class="work-card-title">Pulse Health App</h3>
+                        <p class="work-card-desc">A health & wellness mobile app with AI-powered insights and elegant data visualization.</p>
+                    </div>
+                </article>
+            </div>
+
+            <div class="work-cta reveal-up">
+                <a href="#contact" class="btn btn-outline">
+                    <span>Start Your Project</span>
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                        <path d="M5 10H15M15 10L10 5M15 10L10 15" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section class="process section" id="process">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag reveal-up">04 / Process</span>
+                <h2 class="section-title reveal-up">
+                    How we bring<br>
+                    <em>ideas to life.</em>
+                </h2>
+            </div>
+            <div class="process-steps">
+                <div class="process-step reveal-up">
+                    <div class="process-step-number">01</div>
+                    <div class="process-step-content">
+                        <h3>Discovery</h3>
+                        <p>We deep-dive into your business, audience, and goals. Research, workshops, and strategic analysis lay the foundation for success.</p>
+                    </div>
+                    <div class="process-step-line"></div>
+                </div>
+                <div class="process-step reveal-up">
+                    <div class="process-step-number">02</div>
+                    <div class="process-step-content">
+                        <h3>Design</h3>
+                        <p>Wireframes evolve into stunning high-fidelity designs. We iterate with you until every detail is perfect.</p>
+                    </div>
+                    <div class="process-step-line"></div>
+                </div>
+                <div class="process-step reveal-up">
+                    <div class="process-step-number">03</div>
+                    <div class="process-step-content">
+                        <h3>Develop</h3>
+                        <p>Our engineers transform designs into fast, scalable, and accessible digital products using cutting-edge technology.</p>
+                    </div>
+                    <div class="process-step-line"></div>
+                </div>
+                <div class="process-step reveal-up">
+                    <div class="process-step-number">04</div>
+                    <div class="process-step-content">
+                        <h3>Deploy & Grow</h3>
+                        <p>Launch is just the beginning. We optimize, measure, and continuously improve to maximize your digital impact.</p>
+                    </div>
+                    <div class="process-step-line"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials section" id="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag reveal-up">05 / Testimonials</span>
+                <h2 class="section-title reveal-up">
+                    What our<br>
+                    <em>clients say.</em>
+                </h2>
+            </div>
+            <div class="testimonials-slider">
+                <div class="testimonial-card active reveal-up">
+                    <div class="testimonial-quote">
+                        <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                            <path d="M10 25C10 21.134 13.134 18 17 18V14C10.925 14 6 18.925 6 25V34H16V25H10ZM26 25C26 21.134 29.134 18 33 18V14C26.925 14 22 18.925 22 25V34H32V25H26Z" fill="currentColor" opacity="0.2"/>
+                        </svg>
+                    </div>
+                    <blockquote class="testimonial-text">
+                        "Acemacan transformed our entire digital presence. Their strategic approach and stunning design work resulted in a 300% increase in user engagement. They're not just an agency — they're a true partner."
+                    </blockquote>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">
+                            <svg viewBox="0 0 48 48" fill="none">
+                                <circle cx="24" cy="24" r="24" fill="#c8ff00" opacity="0.15"/>
+                                <text x="24" y="29" text-anchor="middle" font-family="Inter" font-size="16" font-weight="700" fill="#c8ff00">JR</text>
+                            </svg>
+                        </div>
+                        <div>
+                            <strong>James Rodriguez</strong>
+                            <span>CEO, Nexus Finance</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card reveal-up">
+                    <div class="testimonial-quote">
+                        <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                            <path d="M10 25C10 21.134 13.134 18 17 18V14C10.925 14 6 18.925 6 25V34H16V25H10ZM26 25C26 21.134 29.134 18 33 18V14C26.925 14 22 18.925 22 25V34H32V25H26Z" fill="currentColor" opacity="0.2"/>
+                        </svg>
+                    </div>
+                    <blockquote class="testimonial-text">
+                        "Working with Acemacan was a game-changer. Their attention to detail and creative problem-solving elevated our brand to a level we never thought possible. Simply world-class."
+                    </blockquote>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">
+                            <svg viewBox="0 0 48 48" fill="none">
+                                <circle cx="24" cy="24" r="24" fill="#00d4ff" opacity="0.15"/>
+                                <text x="24" y="29" text-anchor="middle" font-family="Inter" font-size="16" font-weight="700" fill="#00d4ff">SK</text>
+                            </svg>
+                        </div>
+                        <div>
+                            <strong>Sarah Kim</strong>
+                            <span>Creative Director, Vertex Studios</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card reveal-up">
+                    <div class="testimonial-quote">
+                        <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                            <path d="M10 25C10 21.134 13.134 18 17 18V14C10.925 14 6 18.925 6 25V34H16V25H10ZM26 25C26 21.134 29.134 18 33 18V14C26.925 14 22 18.925 22 25V34H32V25H26Z" fill="currentColor" opacity="0.2"/>
+                        </svg>
+                    </div>
+                    <blockquote class="testimonial-text">
+                        "The team at Acemacan delivered our e-commerce platform ahead of schedule and above expectations. Sales increased 40% within the first quarter. Incredible results."
+                    </blockquote>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">
+                            <svg viewBox="0 0 48 48" fill="none">
+                                <circle cx="24" cy="24" r="24" fill="#ff6b35" opacity="0.15"/>
+                                <text x="24" y="29" text-anchor="middle" font-family="Inter" font-size="16" font-weight="700" fill="#ff6b35">ML</text>
+                            </svg>
+                        </div>
+                        <div>
+                            <strong>Marie Laurent</strong>
+                            <span>Founder, Lumière Fashion</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-nav reveal-up">
+                <button class="testimonial-btn" id="prevTestimonial" aria-label="Previous testimonial">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                        <path d="M15 10H5M5 10L10 5M5 10L10 15" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </button>
+                <div class="testimonial-dots">
+                    <span class="testimonial-dot active"></span>
+                    <span class="testimonial-dot"></span>
+                    <span class="testimonial-dot"></span>
+                </div>
+                <button class="testimonial-btn" id="nextTestimonial" aria-label="Next testimonial">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                        <path d="M5 10H15M15 10L10 5M15 10L10 15" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="team section" id="team">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag reveal-up">06 / Team</span>
+                <h2 class="section-title reveal-up">
+                    The minds<br>
+                    <em>behind the magic.</em>
+                </h2>
+            </div>
+            <div class="team-grid">
+                <div class="team-member reveal-up">
+                    <div class="team-member-image">
+                        <svg viewBox="0 0 400 500" fill="none">
+                            <rect width="400" height="500" rx="16" fill="#111"/>
+                            <circle cx="200" cy="180" r="80" fill="url(#tGrad1)" opacity="0.15"/>
+                            <circle cx="200" cy="160" r="45" fill="#1a1a1a"/>
+                            <circle cx="200" cy="150" r="30" fill="#222"/>
+                            <ellipse cx="200" cy="250" rx="50" ry="30" fill="#1a1a1a"/>
+                            <rect x="60" y="340" width="280" height="4" rx="2" fill="#c8ff00" opacity="0.3"/>
+                            <rect x="100" y="360" width="200" height="3" rx="1.5" fill="#fff" opacity="0.08"/>
+                            <defs>
+                                <linearGradient id="tGrad1" x1="120" y1="100" x2="280" y2="260">
+                                    <stop offset="0%" style="stop-color:#c8ff00"/>
+                                    <stop offset="100%" style="stop-color:#00d4ff"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                    <h4 class="team-member-name">Alex Chen</h4>
+                    <span class="team-member-role">Founder & Creative Director</span>
+                </div>
+                <div class="team-member reveal-up">
+                    <div class="team-member-image">
+                        <svg viewBox="0 0 400 500" fill="none">
+                            <rect width="400" height="500" rx="16" fill="#111"/>
+                            <circle cx="200" cy="180" r="80" fill="url(#tGrad2)" opacity="0.15"/>
+                            <circle cx="200" cy="160" r="45" fill="#1a1a1a"/>
+                            <circle cx="200" cy="150" r="30" fill="#222"/>
+                            <ellipse cx="200" cy="250" rx="50" ry="30" fill="#1a1a1a"/>
+                            <rect x="60" y="340" width="280" height="4" rx="2" fill="#00d4ff" opacity="0.3"/>
+                            <rect x="100" y="360" width="200" height="3" rx="1.5" fill="#fff" opacity="0.08"/>
+                            <defs>
+                                <linearGradient id="tGrad2" x1="120" y1="100" x2="280" y2="260">
+                                    <stop offset="0%" style="stop-color:#00d4ff"/>
+                                    <stop offset="100%" style="stop-color:#7b61ff"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                    <h4 class="team-member-name">Priya Sharma</h4>
+                    <span class="team-member-role">Head of Design</span>
+                </div>
+                <div class="team-member reveal-up">
+                    <div class="team-member-image">
+                        <svg viewBox="0 0 400 500" fill="none">
+                            <rect width="400" height="500" rx="16" fill="#111"/>
+                            <circle cx="200" cy="180" r="80" fill="url(#tGrad3)" opacity="0.15"/>
+                            <circle cx="200" cy="160" r="45" fill="#1a1a1a"/>
+                            <circle cx="200" cy="150" r="30" fill="#222"/>
+                            <ellipse cx="200" cy="250" rx="50" ry="30" fill="#1a1a1a"/>
+                            <rect x="60" y="340" width="280" height="4" rx="2" fill="#ff6b35" opacity="0.3"/>
+                            <rect x="100" y="360" width="200" height="3" rx="1.5" fill="#fff" opacity="0.08"/>
+                            <defs>
+                                <linearGradient id="tGrad3" x1="120" y1="100" x2="280" y2="260">
+                                    <stop offset="0%" style="stop-color:#ff6b35"/>
+                                    <stop offset="100%" style="stop-color:#ff2d55"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                    <h4 class="team-member-name">Marcus Webb</h4>
+                    <span class="team-member-role">Lead Engineer</span>
+                </div>
+                <div class="team-member reveal-up">
+                    <div class="team-member-image">
+                        <svg viewBox="0 0 400 500" fill="none">
+                            <rect width="400" height="500" rx="16" fill="#111"/>
+                            <circle cx="200" cy="180" r="80" fill="url(#tGrad4)" opacity="0.15"/>
+                            <circle cx="200" cy="160" r="45" fill="#1a1a1a"/>
+                            <circle cx="200" cy="150" r="30" fill="#222"/>
+                            <ellipse cx="200" cy="250" rx="50" ry="30" fill="#1a1a1a"/>
+                            <rect x="60" y="340" width="280" height="4" rx="2" fill="#7b61ff" opacity="0.3"/>
+                            <rect x="100" y="360" width="200" height="3" rx="1.5" fill="#fff" opacity="0.08"/>
+                            <defs>
+                                <linearGradient id="tGrad4" x1="120" y1="100" x2="280" y2="260">
+                                    <stop offset="0%" style="stop-color:#7b61ff"/>
+                                    <stop offset="100%" style="stop-color:#c8ff00"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                    <h4 class="team-member-name">Sofia Martinez</h4>
+                    <span class="team-member-role">Strategy Director</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact section" id="contact">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <span class="section-tag reveal-up">07 / Contact</span>
+                    <h2 class="contact-title reveal-up">
+                        Let's create<br>
+                        something<br>
+                        <em>extraordinary.</em>
+                    </h2>
+                    <p class="contact-desc reveal-up">
+                        Have a project in mind? We'd love to hear about it. 
+                        Drop us a line and let's start a conversation.
+                    </p>
+                    <div class="contact-details reveal-up">
+                        <a href="mailto:hello@acemacan.com" class="contact-link">
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                <path d="M3 5L10 11L17 5M3 15H17V5H3V15Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            hello@acemacan.com
+                        </a>
+                        <a href="tel:+1234567890" class="contact-link">
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                <path d="M3 4C3 3.44772 3.44772 3 4 3H7L9 7L7 8.5C7 8.5 8 11 10.5 13.5C13 16 14.5 13 14.5 13L16 11L20 13V16C20 16.5523 19.5523 17 19 17C10 17 3 10 3 4Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" transform="scale(0.9) translate(1,1)"/>
+                            </svg>
+                            +1 (234) 567-890
+                        </a>
+                    </div>
+                    <div class="contact-social reveal-up">
+                        <a href="#" class="social-link" aria-label="Twitter/X">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                                <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" fill="currentColor"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="LinkedIn">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                                <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" fill="currentColor"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Instagram">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z" fill="currentColor"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Dribbble">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                                <path d="M12 24C5.385 24 0 18.615 0 12S5.385 0 12 0s12 5.385 12 12-5.385 12-12 12zm10.12-10.358c-.35-.11-3.17-.953-6.384-.438 1.34 3.684 1.887 6.684 1.992 7.308 2.3-1.555 3.936-4.02 4.395-6.87zm-6.115 7.808c-.153-.9-.75-4.032-2.19-7.77l-.066.022c-5.79 2.016-7.86 6.01-8.046 6.38 1.73 1.35 3.92 2.166 6.297 2.166 1.42 0 2.77-.29 4.005-.798zm-11.62-2.58c.232-.4 3.045-5.055 8.332-6.765.135-.045.27-.084.405-.12-.26-.585-.54-1.167-.832-1.74C7.17 11.775 2.206 11.71 1.756 11.7l-.004.312c0 2.633.998 5.037 2.634 6.855zm-2.42-8.955c.46.008 4.683.026 9.477-1.248-1.698-3.018-3.53-5.558-3.8-5.928-2.868 1.35-5.01 3.99-5.676 7.17zm7.56-7.872c.282.39 2.145 2.906 3.822 6 3.645-1.365 5.19-3.44 5.373-3.702-2.07-1.84-4.78-2.96-7.755-2.96-.488 0-.97.04-1.44.112zm10.14 3.5c-.225.3-1.905 2.532-5.7 4.088.22.448.43.9.623 1.357.07.157.138.316.2.474 3.39-.426 6.75.256 7.09.323-.02-2.336-.84-4.48-2.213-6.242z" fill="currentColor"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <form class="contact-form reveal-up" id="contactForm">
+                    <div class="form-group">
+                        <label for="name" class="form-label">Your Name</label>
+                        <input type="text" id="name" name="name" class="form-input" placeholder="John Doe" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email" class="form-label">Email Address</label>
+                        <input type="email" id="email" name="email" class="form-input" placeholder="john@example.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="project" class="form-label">Project Type</label>
+                        <select id="project" name="project" class="form-input form-select">
+                            <option value="" disabled selected>Select a service</option>
+                            <option value="web-design">Web Design</option>
+                            <option value="web-development">Web Development</option>
+                            <option value="branding">Brand Identity</option>
+                            <option value="marketing">Digital Marketing</option>
+                            <option value="strategy">Digital Strategy</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="message" class="form-label">Tell us about your project</label>
+                        <textarea id="message" name="message" class="form-input form-textarea" placeholder="Share your vision..." rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">
+                        <span>Send Message</span>
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path d="M5 10H15M15 10L10 5M15 10L10 15" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <a href="#" class="footer-logo">
+                        <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                            <rect width="40" height="40" rx="8" fill="currentColor"/>
+                            <path d="M12 28L20 12L28 28H24L20 20L16 28H12Z" fill="#0a0a0a"/>
+                        </svg>
+                        <span>ACEMACAN</span>
+                    </a>
+                    <p class="footer-tagline">Crafting digital experiences<br>that drive growth.</p>
+                </div>
+                <div class="footer-links-grid">
+                    <div class="footer-col">
+                        <h5>Company</h5>
+                        <a href="#about">About Us</a>
+                        <a href="#team">Our Team</a>
+                        <a href="#work">Portfolio</a>
+                        <a href="#contact">Contact</a>
+                    </div>
+                    <div class="footer-col">
+                        <h5>Services</h5>
+                        <a href="#services">Digital Strategy</a>
+                        <a href="#services">UI/UX Design</a>
+                        <a href="#services">Web Development</a>
+                        <a href="#services">Digital Marketing</a>
+                    </div>
+                    <div class="footer-col">
+                        <h5>Connect</h5>
+                        <a href="#">Twitter / X</a>
+                        <a href="#">LinkedIn</a>
+                        <a href="#">Instagram</a>
+                        <a href="#">Dribbble</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Acemacan. All rights reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/script.js"></script>
+</body>
+</html>
